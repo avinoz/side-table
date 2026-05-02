@@ -17,33 +17,76 @@
     <video class="bg-video" autoplay muted loop playsinline>
       <source src="./st-bg.mp4" type="video/mp4" />
     </video>
-    <main class="page">
-      <header class="topbar">
-        <a href="./index.html" aria-label="Back to home">
-          <img src="./st-logo.png" alt="ST logo" class="topbar-logo" />
-        </a>
-        <p class="location">Coming Soon to Berkeley</p>
-      </header>
 
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-header-logo" href="./index.html" aria-label="Side Table home">
+          <img src="./st-logo.png" alt="Side Table" />
+        </a>
+        <button type="button" class="site-nav-toggle" id="siteNavToggle" aria-expanded="false" aria-controls="siteNavDrawer">
+          <span class="site-nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+        <nav class="site-nav site-nav--desktop" id="siteNavDesktop" aria-label="Primary">
+          <ul id="primaryNavList">
+            <li><a href="./index.html" class="is-current">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./order-ahead.html">Order Ahead</a></li>
+            <li><a href="./survey.html">Survey</a></li>
+            <li><a href="./join-us.html">Join Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div
+      class="site-nav-drawer"
+      id="siteNavDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menu"
+      aria-hidden="true"
+    >
+      <div class="site-nav-drawer-backdrop" id="siteNavDrawerBackdrop"></div>
+      <div class="site-nav-drawer-panel">
+        <div class="site-nav-drawer-top">
+          <span class="site-nav-drawer-title">Menu</span>
+          <button type="button" class="site-nav-drawer-close" id="siteNavDrawerClose" aria-label="Close menu">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <nav class="site-nav site-nav--drawer" aria-label="Primary">
+          <ul id="primaryNavDrawerList"></ul>
+        </nav>
+      </div>
+    </div>
+
+    <main class="page" id="main-content">
       <section class="hero">
         <img src="./st-wordmark.png" alt="Side Table logo" class="hero-logo" />
         <p class="eyebrow">Opening Soon</p>
-        <h1>We're here,<br><span class="mar-right">between friends.</span></span></h1>
+
+        <h1>
+          Great brews.<br />
+          Better crumbs.<br />
+          <span class="mar-right">Awesome Vibes.</span>
+        </h1>
         <p class="intro">
-          Side Table is a new coffeehouse opening in South Berkeley. We are building a
-          space for the neighborhood to share their stories over food and drinks. Help us
-          build the perfect coffeehouse and stay tune for our updates!
+          Side Table is a new coffeehouse opening in South Berkeley. We are building a space
+          for the neighborhood to share their stories over food and drinks. Help us build the
+          perfect coffeehouse and stay tuned for our updates!
         </p>
         <div class="CTA-container">
-        <section class="CTA">
-          <a class="cta-link" href="./survey.html" aria-label="Help shape our menu">
-            <span class="cta-line cta-line-top">Help Shape</span>
-            <span class="cta-line cta-line-middle">Our</span>
-            <span class="cta-line cta-line-bottom">Menu</span>
-          </a>
-        </section>
-      </div>
+          <section class="CTA">
+            <a class="cta-link" href="./survey.html" aria-label="Help shape our menu">
+              <span class="cta-line cta-line-top">Help Shape</span>
+              <span class="cta-line cta-line-middle">Our</span>
+              <span class="cta-line cta-line-bottom">Menu</span>
+            </a>
+          </section>
+        </div>
       </section>
+
       <section class="card-cont">
         <div class="card email">
           <h2>Be in the Know</h2>
@@ -59,13 +102,37 @@
               <button type="submit">Inform Me</button>
             </div>
           </form>
-          </div> 
-        </section>
-
-      <p class="footnote">
-        Side Table • Berkeley • Coming 2026
-      </p>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="site-footer-contact">
+          <p><strong>Address</strong> — TBD, South Berkeley, CA</p>
+          <p>
+            <strong>Email</strong> —
+            <a href="mailto:hello@sidetablecoffee.com">hello@sidetablecoffee.com</a>
+          </p>
+          <p><strong>Phone</strong> — 510.XXX.XXXX</p>
+        </div>
+        <div class="site-footer-social-container">
+          <div class="site-footer-social">
+            <a
+              href="https://www.instagram.com/sidetablecoffee/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+          </div>
+          <div class="site-footer-legal">
+            <a href="#">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
+            <a href="#">Your Privacy Choices</a>
+          </div>
+        </div>
+      </div>
+    </footer>
 
     <script src="./script.js"></script>
   </body>
