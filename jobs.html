@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Jobs | Side Table Coffee & Tea</title>
+    <meta
+      name="description"
+      content="Careers at Side Table — neighborhood coffee and tea in South Berkeley. We’re hiring for our opening team."
+    />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Over+the+Rainbow&family=Knewave&family=Grape+Nuts&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <img src="./texture-sm.jpg" alt="" class="bg-texture" />
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="./st-bg.mp4" type="video/mp4" />
+    </video>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-header-img" href="./index.html" aria-label="Side Table">
+          <!-- <img src="./st-logo-white.png" alt="" class="site-header-logo" /> -->
+          <img src="./st-scribble.png" alt="Side Table" class="site-header-wordmark" />
+        </a>
+        <button type="button" class="site-nav-toggle" id="siteNavToggle" aria-expanded="false" aria-controls="siteNavDrawer">
+          <span class="site-nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+        <nav class="site-nav site-nav--desktop" id="siteNavDesktop" aria-label="Primary">
+          <ul id="primaryNavList">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./index.html#visit">About Us</a></li>
+            <li><a href="./index.html#menus">Menus</a></li>
+            <li><a href="./survey.html">Survey</a></li>
+            <li><a href="./jobs.html" class="is-current">Jobs</a></li>
+            <!-- <li><a class="site-nav-cta" href="./order-ahead.html">Order Now</a></li> -->
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div
+      class="site-nav-drawer"
+      id="siteNavDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menu"
+      aria-hidden="true"
+    >
+      <div class="site-nav-drawer-backdrop" id="siteNavDrawerBackdrop"></div>
+      <div class="site-nav-drawer-panel">
+        <div class="site-nav-drawer-top">
+          <span class="site-nav-drawer-title">Menu</span>
+          <button type="button" class="site-nav-drawer-close" id="siteNavDrawerClose" aria-label="Close menu">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <nav class="site-nav site-nav--drawer" aria-label="Primary">
+          <ul id="primaryNavDrawerList"></ul>
+        </nav>
+      </div>
+    </div>
+
+    <main class="page page--inner" id="main-content">
+      <section class="st-sub-hero">
+        <p class="st-kicker">Careers</p>
+        <h1 class="st-display st-display--survey">Join our team</h1>
+        <p class="st-lede st-lede--center">
+          We’re building a neighborhood coffeehouse in South Berkeley. If you’d like to work with us, send a note—we’ll
+          reach out as we staff up for opening.
+        </p>
+      </section>
+
+      <section class="card jobs">
+        <h2>We're looking for <span class="jobs-list">baristas</span> & <span class="jobs-list">a manager</span></h2>
+
+        <h2>Compensation &amp; benefits</h2>
+        <p>
+          We intend to offer a competitive hourly rate plus tips, with details finalized closer to hire. We’re committed
+          to predictable scheduling, paid sick time in line with California law, and shift perks including drinks,
+          meals where applicable, and team discounts.
+        </p>
+
+        <h2>Schedule</h2>
+        <p>
+          Side Table is slated to open summer 2026. We expect a mix of full-time and part-time shifts covering mornings
+          through late nights—exact hours will mirror our published shop hours once we’re live. Weekend availability is a
+          strong plus for cafe roles.
+        </p>
+
+        <h2>What you’ll gain</h2>
+        <div class="about-points">
+          <div>• Hands-on training on espresso, tea service, and assemble food in our kitchen.</div>
+          <div>• A collaborative crew focused on hospitality and consistency—not rush alone.</div>
+          <div>• Be part of our communtiy in South Berkeley.</div>
+        </div>
+
+        <h2>Equal opportunity</h2>
+        <p>
+          Side Table is an equal opportunity employer. We welcome applicants of all backgrounds and do not discriminate on
+          the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, or
+          veteran status.
+        </p>
+
+        <h2>Our Values</h2>
+        <p>
+          Side Table is a neighborhood coffee and tea house—great drinks, real food, and room to stay awhile. We care
+          about the human connection in our community above all else.
+        </p>
+
+        <div class="jobs-apply">
+          <h2>How to apply</h2>
+          <p>
+            Email <a href="mailto:hello@sidetableberkeley.com?subject=Jobs%20at%20Side%20Table">hello@sidetableberkeley.com</a>
+            with the subject line <strong>Jobs</strong>. Include a short note about yourself, the role you’re interested in,
+            and your general availability. A resume or work history is welcome but not required to start the conversation.
+          </p>
+          <p class="jobs-apply-actions">
+            <a class="st-btn st-btn--light" href="mailto:hello@sidetableberkeley.com?subject=Jobs%20at%20Side%20Table"
+              >Email us to apply</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="st-ticker" role="presentation" aria-hidden="true">
+      <div class="st-ticker-track">
+        <span class="st-ticker-segment"
+          >Side Table Coffee · South Berkeley · Open daily · Community first · Crafted with care ·
+        </span>
+        <span class="st-ticker-segment" aria-hidden="true"
+          >Side Table Coffee · South Berkeley · Open daily · Community first · Crafted with care ·
+        </span>
+      </div>
+    </div>
+
+    <footer class="site-footer site-footer--theme">
+      <div class="site-footer-inner">
+        <div class="site-footer-contact">
+          <div class="footer-item">
+            <div class="footer-label">Contact</div>
+            <div>
+              <a href="mailto:hello@sidetableberkeley.com">hello@sidetableberkeley.com</a><br />
+              <span>South Berkeley, CA</span>
+            </div>
+          </div>
+          <div class="footer-item">
+            <div class="footer-label">Follow</div>
+            <a
+              class="social-icon"
+              aria-label="Follow us on Instagram"
+              href="https://www.instagram.com/sidetablecoffee/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img src="./insta-white.png" alt="Instagram"
+            /></a>
+          </div>
+        </div>
+        <div class="site-footer-social-container">
+          <span class="privacy-link">© 2026 Side Table. All rights reserved.</span>
+          <span class="privacy-link">Berkeley, California</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
