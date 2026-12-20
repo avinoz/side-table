@@ -1270,6 +1270,7 @@ html.js-gsap-active .page--home .reveal-img img {
 
 .st-moment .st-visit-grid {
   align-items: stretch;
+  justify-content: flex-end;
 }
 
 .st-moment .st-section-title {
